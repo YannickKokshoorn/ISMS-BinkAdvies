@@ -1,2 +1,0 @@
-# ISMS-BinkAdvies
-ISMS concept
